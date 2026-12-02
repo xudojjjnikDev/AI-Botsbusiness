@@ -143,14 +143,15 @@ if (contactForm) {
 
 // ===== NAVBAR ПРИ СКРОЛЛЕ =====
 const navbar = document.querySelector('.navbar');
+
 window.addEventListener('scroll', () => {
     if (window.scrollY > 80) {
-        navbar.style.background = 'rgba(255,255,255,0.97)';
-        navbar.style.backdropFilter = 'blur(10px)';
-        navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+        navbar.style.background = 'rgba(11, 9, 17, 0.94)';
+        navbar.style.backdropFilter = 'blur(18px)';
+        navbar.style.boxShadow = '0 8px 35px rgba(0,0,0,0.25)';
     } else {
-        navbar.style.background = '#fff';
-        navbar.style.backdropFilter = 'none';
-        navbar.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+        navbar.style.background = 'rgba(11, 9, 17, 0.82)';
+        navbar.style.backdropFilter = 'blur(18px)';
+        navbar.style.boxShadow = 'none';
     }
 }, { passive: true });
